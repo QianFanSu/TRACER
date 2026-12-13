@@ -1,0 +1,20 @@
+{
+  "agent1": {
+    "input_tokens": 78009,
+    "output_tokens": 25204,
+    "total_tokens": 103213,
+    "calls": 1004
+  },
+  "agent2_and_agent3": {
+    "input_tokens": 17302498,
+    "output_tokens": 648275,
+    "total_tokens": 17950773,
+    "calls": 3920
+  },
+  "total": {
+    "input_tokens": 17380507,
+    "output_tokens": 673479,
+    "total_tokens": 18053986,
+    "calls": 4924
+  }
+}
